@@ -1,0 +1,23 @@
+# Agent 配置文件
+
+# LLM 配置
+llm:
+  api_base: "https://api.openai.com/v1"
+  api_key: "your-api-key-here"
+  model: "gpt-3.5-turbo"
+  temperature: 0.7
+  max_tokens: 1000
+
+# Agent 配置
+agent:
+  name: "个人助手"
+  description: "我是一个智能助手，可以使用各种工具帮助你完成任务"
+  max_iterations: 5  # 最大推理-行动循环次数
+
+# 工具配置
+tools:
+  enabled:
+    - calculator
+    - datetime
+    - weather
+    - note
